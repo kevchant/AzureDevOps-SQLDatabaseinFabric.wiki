@@ -1,0 +1,3 @@
+I show an example of how you can deploy with both methods using Classic Pipelines instead in another blog post called '[Two ways to perform CI/CD for SQL databases in Fabric using Azure DevOps](https://www.kevinrchant.com/2024/11/29/two-ways-to-perform-ci-cd-for-sql-databases-in-fabric-using-azure-devops/)'.
+
+Be aware that some organizations are now disabling the use of Classic Pipelines for various reasons. Which I cover in a post about [disabling pipelines](https://www.kevinrchant.com/2023/03/02/thoughts-about-disabling-classic-pipelines-in-azure-devops/).
